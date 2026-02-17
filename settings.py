@@ -1,0 +1,15 @@
+base_url = 'https://b2c.passport.rt.ru/'
+
+valid_email = 'irina.zaitsewa@yandex.ru'
+valid_password = 'QWEeasdfg123!'
+valid_phone = '+79208121990'
+valid_firstname = 'Ирина'
+valid_lastname = 'Незайцева'
+valid_login = 'rtkid_1770726724477'
+valid_region = 'Москва г'
+
+invalid_email = 'irina.zaitsewa@yandex.ur'
+invalid_password = 'QWEeasdfg'
+invalid_phone = '+79301234567'
+invalid_login = 'rtkid_1770726724488'
+invalid_ls = '111111111111'
